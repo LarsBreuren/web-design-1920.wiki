@@ -23,3 +23,7 @@ Larissa had her webcam & screenshare turned on.
 - Tabben tested, works good.
 - Made a script with JS that randomizes activities so that it changes (as if days pass).
 - Values are now passed as Larissa walks through the steps, making it less confusing.
+
+Improved month selection:
+![dropdown](https://user-images.githubusercontent.com/43336468/81085314-5efe1e80-8ef7-11ea-950e-2b6b41f51454.png)
+
