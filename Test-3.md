@@ -16,3 +16,6 @@ Same setup as last week->
 - New page added with important dates for the upcoming time.
 
 Overal pretty happy with the new layout.
+
+New homepage layout and added link: 
+![home](https://user-images.githubusercontent.com/43336468/81075399-9914f380-8eea-11ea-9e2c-0df69659a41a.png)
