@@ -6,7 +6,7 @@ She likes websites to have specific headers and a optimized flow, this way she c
 She uses the tab & h button alot to navigatie trough pages, i used this to my advantage in the website to make it very easy for her to use.
 
 
-## Igore conventions
+## Ignore conventions
 I was given the advice not to go to google and search "How to make a website for blind people". 
 This would give me a checklist that would maybe improve things a little bit (mostly code stuff) but not how to improve a website for Larissa. This is also a little bit combined with prioritise identity because i carefully listened how Larissa goes trough webpages to find the content she needs. 
 Larissa uses a very high reading speed on JAW and likes to skip alot of content, not all users are like this.
